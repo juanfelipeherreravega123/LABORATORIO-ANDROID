@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">BeerAdviser</string>
+    <string name="find_beer">Encontrar Estacion</string>
+    <string name="brands">Ninguna Zona Seleccionada</string>
+
+    <string-array name="beer_colors">
+        <item>Caribe</item>
+        <item>Andina</item>
+        <item>Pacífico</item>
+        <item>Orinoquía</item>
+        <item>Amazonía</item>
+    </string-array>
+
+
+</resources>
